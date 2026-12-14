@@ -1127,6 +1127,128 @@
     .day-card .day-image-overlay { height: 160px; }
   }
 </style>
+<style id="cx-style">.cx{--cx-ink:#f1f5f9;--cx-ink2:#cbd5e1;--cx-ink3:#94a3b8;--cx-line:rgba(255,255,255,.09);--cx-line2:rgba(255,255,255,.18);--cx-panel:rgba(15,23,42,.85);--cx-acc:#00e68a;--cx-hd:#f1f5f9;--cx-hd2:#94a3b8}
+.cx-section{padding:5rem 1.5rem;max-width:1100px;margin:0 auto}
+@media (max-width:560px){.cx-section{padding:3rem 16px}}
+.cx-note{--cx-ink2:#cbd5e1;--cx-ice:#8FD3FF;--cx-acc:#00e68a}
+.cx-navbtn{display:inline-block;margin-top:18px;padding:9px 18px;border-radius:999px;border:1px solid rgba(0,230,138,.5);background:rgba(0,230,138,.1);color:#e2fdf1;text-decoration:none;font-size:14px}
+.cx-navbtn:hover{background:rgba(0,230,138,.2)}
+
+.cx{--cx-ice:#8FD3FF;--cx-wood:#E2A86B;--cx-night:#0B1A30;font-size:14.5px;line-height:1.75;color:var(--cx-ink)}
+.cx *{box-sizing:border-box}
+.cx-hero{position:relative;border-radius:22px;overflow:hidden;padding:34px 26px 30px;margin:0 0 22px;background:
+ radial-gradient(60% 90% at 15% 0%,rgba(111,227,177,.35),transparent 70%),radial-gradient(50% 80% at 90% 10%,rgba(143,211,255,.28),transparent 70%),linear-gradient(160deg,#0D2340,#081426 70%);color:#EAF1F7;border:1px solid rgba(160,190,220,.18)}
+.cx-hero .cx-kicker{font-family:Fraunces,"Playfair Display",serif;font-style:italic;letter-spacing:.04em;color:#8FD3FF;font-size:14px}
+.cx-hero h2{margin:6px 0 2px;font-size:clamp(26px,5vw,40px);font-weight:500;color:#fff;line-height:1.25}
+.cx-hero .cx-en{font-family:Fraunces,"Playfair Display",serif;font-size:clamp(16px,2.6vw,20px);color:#6FE3B1}
+.cx-hero p{margin:12px 0 0;color:rgba(234,241,247,.82);max-width:62ch}
+.cx-legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;font-size:12px;color:rgba(234,241,247,.75);align-items:center}
+.cx-k{display:inline-block;font-size:11px;line-height:1;padding:4px 7px;border-radius:999px;margin-right:6px;vertical-align:1px;font-weight:600;white-space:nowrap;border:1px solid transparent}
+.cx-k-sci{background:rgba(143,211,255,.16);color:#8FD3FF;border-color:rgba(143,211,255,.35)}
+.cx-k-his{background:rgba(226,168,107,.16);color:#E9B67E;border-color:rgba(226,168,107,.35)}
+.cx-k-myth{background:rgba(176,140,255,.16);color:#C3A6FF;border-color:rgba(176,140,255,.35)}
+.cx-k-cus{background:rgba(111,227,177,.14);color:#6FE3B1;border-color:rgba(111,227,177,.35)}
+.cx-k-tour{background:rgba(255,141,161,.14);color:#FF9DB0;border-color:rgba(255,141,161,.35)}
+.cx-k-tip{background:rgba(255,255,255,.08);color:#D5DEE8;border-color:rgba(255,255,255,.2)}
+.cx-toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 26px}
+.cx-toc a{display:block;text-decoration:none;padding:12px 14px;border-radius:14px;background:var(--cx-panel);border:1px solid var(--cx-line);color:var(--cx-ink);font-size:13.5px;line-height:1.4}
+.cx-toc a small{display:block;color:var(--cx-ink3);font-size:11.5px;margin-top:2px}
+.cx-toc a b{color:var(--cx-acc);font-family:Fraunces,"Playfair Display",serif;font-weight:500;margin-right:6px}
+.cx-toc a:hover{border-color:var(--cx-acc)}
+.cx-mod{background:var(--cx-panel);border:1px solid var(--cx-line);border-radius:22px;overflow:hidden;margin:0 0 26px;scroll-margin-top:140px}
+.cx-cover{position:relative;margin:0}
+.cx-cover img{display:block;width:100%;height:clamp(180px,34vw,320px);object-fit:cover}
+.cx-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,11,20,.78))}
+.cx-cover figcaption{position:absolute;left:12px;right:12px;bottom:8px;z-index:1;font-size:10.5px;color:rgba(255,255,255,.78);text-align:right;line-height:1.4}
+.cx-cover figcaption a{color:inherit}
+.cx-body{padding:20px 24px 22px}
+.cx-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:8px}
+.cx-num{font-family:Fraunces,"Playfair Display",serif;font-size:40px;line-height:1;color:var(--cx-acc);opacity:.85;min-width:48px}
+.cx-head h3{margin:0;font-size:clamp(19px,3.6vw,24px);font-weight:600;color:var(--cx-ink);line-height:1.35}
+.cx-head .cx-en{display:block;font-family:Fraunces,"Playfair Display",serif;font-style:italic;font-weight:400;font-size:15px;color:var(--cx-ice)}
+.cx-lede{font-size:15px;color:var(--cx-ink2);margin:6px 0 14px;border-left:3px solid var(--cx-acc);padding-left:12px}
+.cx-ul{margin:0;padding:0;list-style:none}
+.cx-ul li{position:relative;padding:7px 0 7px 16px;border-bottom:1px dashed var(--cx-line);color:var(--cx-ink2)}
+.cx-ul li:last-child{border-bottom:0}
+.cx-ul li::before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--cx-acc)}
+.cx-h4{font-size:13px;letter-spacing:.06em;color:var(--cx-ink3);margin:14px 0 4px;font-weight:600}
+.cx-fun{margin:16px 0 4px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,rgba(226,168,107,.14),rgba(226,168,107,.04));border:1px solid rgba(226,168,107,.3);color:var(--cx-ink2);font-size:13.5px}
+.cx-fun b{color:var(--cx-wood);margin-right:6px}
+.cx-more{margin-top:14px;border-top:1px solid var(--cx-line)}
+.cx-more>summary{cursor:pointer;list-style:none;padding:12px 0 4px;color:var(--cx-acc);font-weight:600;font-size:13.5px}
+.cx-more>summary::-webkit-details-marker{display:none}
+.cx-more>summary::before{content:"＋ ";}
+.cx-more[open]>summary::before{content:"－ ";}
+.cx-more[open]>summary .o{display:none}.cx-more:not([open])>summary .c{display:none}
+.cx-more h5{margin:14px 0 4px;font-size:14px;color:var(--cx-ink)}
+.cx-more p{margin:4px 0 8px;color:var(--cx-ink2)}
+.cx-small{font-size:12px;color:var(--cx-ink3)!important}
+.cx-aside{margin:12px 0;padding:10px 12px;border-radius:12px;border:1px dashed var(--cx-line2);font-size:13px;color:var(--cx-ink2)}
+.cx-aside a,.cx-more a,.cx-src a,.cx-note a{color:var(--cx-ice)}
+.cx-compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 10px}
+.cx-compare>div{padding:10px 12px;border-radius:12px;background:rgba(143,211,255,.06);border:1px solid var(--cx-line)}
+.cx-compare p{margin:4px 0 0;font-size:13px}
+.cx-svgw{max-width:720px;margin:10px auto;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:14px}
+.cx-svg{display:block;width:100%;min-width:560px;height:auto;margin:0;border-radius:14px;background:var(--cx-night);font-family:"Noto Sans SC",sans-serif}
+.cx-svg .t{fill:#DCE6F0;font-size:13px}.cx-svg .t.s{font-size:11.5px;fill:#9FB2C6}.cx-svg .b{font-weight:700}
+.cx-svg .wind path{fill:none;stroke:#F2B36B;stroke-width:2;stroke-dasharray:6 6}
+.cx-svg .earth{fill:#1C4E7A;stroke:#8FD3FF;stroke-width:1.5}
+.cx-svg .field path{fill:none;stroke:rgba(143,211,255,.45);stroke-width:1.2}
+.cx-svg .oval{fill:none;stroke:#6FE3B1;stroke-width:4}
+.cx-svg .l-red{fill:rgba(255,99,99,.22)}.cx-svg .l-green{fill:rgba(111,227,177,.25)}.cx-svg .l-pink{fill:rgba(214,120,255,.25)}.cx-svg .ground{stroke:#9FB2C6}
+.cx-svg .sea{fill:#123A5E}.cx-svg .ice{fill:#DDEFFF}.cx-svg .crack{stroke:#5A86AD;stroke-width:2;fill:none}
+.cx-svg .hull{fill:#C8433F;stroke:#F3C6C4;stroke-width:1.2}.cx-svg .cabin{fill:#E9EEF3}.cx-svg .prop{fill:#F2B36B}
+.cx-svg .arrow{stroke:#F2B36B;stroke-width:3}.cx-svg .arrowh{fill:none;stroke:#F2B36B;stroke-width:3}
+.cx-svg .axis{stroke:#F2B36B;stroke-width:2;stroke-dasharray:5 4}.cx-svg .circle{fill:none;stroke:#6FE3B1;stroke-width:2.5}.cx-svg .eq{stroke:rgba(220,230,240,.5)}
+.cx-svg .grid{stroke:rgba(160,190,220,.15)}.cx-svg .tw{fill:rgba(143,211,255,.35)}.cx-svg .sunb{fill:#F2B36B}
+.cx-trips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;align-items:center}
+.cx-trips>span{font-size:12px;color:var(--cx-ink3);margin-right:2px}
+.cx-trip{display:inline-flex;gap:6px;align-items:center;font:inherit;font-size:12.5px;line-height:1.3;padding:6px 11px;border-radius:999px;border:1px solid rgba(111,227,177,.4);background:rgba(111,227,177,.08);color:var(--cx-ink);cursor:pointer;text-decoration:none;text-align:left}
+.cx-trip b{color:var(--cx-acc);font-weight:600}
+.cx-src{margin-top:14px;padding-top:10px;border-top:1px solid var(--cx-line);font-size:12px;color:var(--cx-ink3)}
+.cx-src ul{margin:4px 0 0;padding-left:18px}.cx-src li{margin:2px 0;word-break:break-word}
+.cx-fig{margin:12px 0}.cx-fig img{display:block;width:100%;height:auto;border-radius:14px}
+.cx-fig figcaption{font-size:11px;color:var(--cx-ink3);margin-top:4px;line-height:1.5}.cx-fig figcaption a{color:inherit}
+.cx-fig-sm img{max-height:260px;object-fit:cover}
+.cx-fig-map img{max-width:360px;margin:0 auto;background:#fff;padding:6px}
+.cx-tl{list-style:none;margin:10px 0 6px;padding:0 0 0 18px;border-left:2px solid rgba(226,168,107,.45)}
+.cx-tl li{position:relative;padding:5px 0 8px}
+.cx-tl li::before{content:"";position:absolute;left:-25px;top:12px;width:10px;height:10px;border-radius:50%;background:var(--cx-wood);box-shadow:0 0 0 3px rgba(226,168,107,.2)}
+.cx-tl b{display:inline-block;min-width:64px;color:var(--cx-wood);font-family:Fraunces,"Playfair Display",serif;font-size:15px}
+.cx-tl span{color:var(--cx-ink2)}
+.cx-sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:34px 0 6px;scroll-margin-top:140px}
+.cx-sec-h h3{margin:0;font-size:clamp(20px,3.6vw,26px);color:var(--cx-hd);font-weight:500}
+.cx-sec-h span{font-family:Fraunces,"Playfair Display",serif;font-style:italic;color:var(--cx-ice)}
+.cx-sec-p{color:var(--cx-hd2);font-size:13.5px;margin:0 0 14px;max-width:66ch}
+.cx-food{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.cx-fcard{background:var(--cx-panel);border:1px solid var(--cx-line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.cx-fcard img{display:block;width:100%;height:160px;object-fit:cover}
+.cx-fcard .fb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cx-fcard .fi{font-family:Fraunces,"Playfair Display",serif;font-size:18px;color:var(--cx-ink);line-height:1.2}
+.cx-fcard .fe{font-size:12px;color:var(--cx-ice)}
+.cx-fcard .fz{font-size:14px;font-weight:600;color:var(--cx-ink)}
+.cx-fcard p{margin:2px 0 6px;font-size:13px;color:var(--cx-ink2);flex:1}
+.cx-fcard .ft{display:flex;flex-wrap:wrap;gap:5px}
+.cx-fcard .ft span{font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(111,227,177,.12);color:var(--cx-acc);border:1px solid rgba(111,227,177,.3)}
+.cx-fcard .ft span.s{background:rgba(143,211,255,.12);color:var(--cx-ice);border-color:rgba(143,211,255,.3)}
+.cx-fcard .ft span.r{background:rgba(226,168,107,.12);color:var(--cx-wood);border-color:rgba(226,168,107,.3)}
+.cx-fcard .fc{font-size:10px;color:var(--cx-ink3);padding:0 14px 10px;line-height:1.4}.cx-fcard .fc a{color:inherit}
+.cx-words{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cx-word{background:var(--cx-panel);border:1px solid var(--cx-line);border-radius:14px;padding:0}
+.cx-word>summary{list-style:none;cursor:pointer;padding:12px 14px}
+.cx-word>summary::-webkit-details-marker{display:none}
+.cx-word .w{display:block;font-family:Fraunces,"Playfair Display",serif;font-size:19px;color:var(--cx-ink)}
+.cx-word .m{display:block;font-size:12.5px;color:var(--cx-acc)}
+.cx-word p{margin:0;padding:0 14px 12px;font-size:12.5px;color:var(--cx-ink2)}
+.cx-word[open]{border-color:var(--cx-acc)}
+.cx-credits{font-size:11px;color:var(--cx-hd2);margin-top:22px;line-height:1.6}
+.cx-credits a{color:inherit}
+.cx-note{margin:14px 0 4px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,rgba(143,211,255,.10),rgba(111,227,177,.06));border:1px solid rgba(143,211,255,.28);font-size:13px;line-height:1.7;color:var(--cx-ink2)}
+.cx-note .cx-nt{display:block;font-size:11.5px;letter-spacing:.05em;color:var(--cx-ice);font-weight:600;margin-bottom:2px}
+.cx-go{display:inline-block;margin-top:6px;font:inherit;font-size:12.5px;color:var(--cx-acc);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:560px){.cx-body{padding:16px 16px 18px}.cx-hero{padding:26px 18px}.cx-num{font-size:32px;min-width:38px}.cx-compare{grid-template-columns:1fr}.cx-food{grid-template-columns:1fr 1fr;gap:10px}.cx-fcard img{height:120px}.cx-fcard .fb{padding:10px}.cx-fcard p{font-size:12.5px}}
+@media (max-width:380px){.cx-food{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -1140,6 +1262,7 @@
     <h1>芬兰极光之旅</h1>
     <p class="hero-en">Finland Aurora Adventure 2027</p>
     <p class="hero-subtitle">2027年1月2日 – 1月11日 &middot; 拉普兰 &middot; 玻璃穹顶 &middot; 北极光 &middot; 冰雪世界</p>
+    <a class="cx-navbtn" href="#culture">✦ 文化 Culture · 北极圈文化与拉普兰生活</a>
     <div class="hero-stats">
       <div class="hero-stat">
         <div class="hero-stat-value">9</div>
@@ -1235,7 +1358,7 @@
 <section class="days-section">
 
   <!-- DAY 1 -->
-  <div class="day-card has-image">
+  <div id="v1-day1" class="day-card has-image">
     <img class="day-image" src="https://images.unsplash.com/photo-1675703479350-297c33e8e2dd?w=1200&q=80&auto=format" alt="Northern Lights" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1323,6 +1446,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>今晚的“狐狸之火”：芬兰语 Revontulet 来自狐狸尾巴扫出火花的民间传说；科学上，它是太阳带电粒子在约 100–300 km 高空撞击氧、氮发出的光。肉眼看起来常比照片淡，这是正常的。<br><a class="cx-go" href="#cx-aurora">阅读：极光的科学与传说 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">HEL→RVN 机票</span><span class="c-val">CNY 2,230 / 2人</span></div>
         <div class="cost-chip"><span class="c-label">极光追猎</span><span class="c-val">€340 / 2人 · 已付</span></div>
@@ -1332,7 +1456,7 @@
   </div>
 
   <!-- DAY 2 -->
-  <div class="day-card has-image">
+  <div id="v1-day2" class="day-card has-image">
     <img class="day-image" src="https://images.unsplash.com/photo-1579005106920-4815e4662851?w=1200&q=80&auto=format" alt="Icebreaker Ship" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1425,6 +1549,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>芬兰是世界上唯一一个冬季所有港口都可能被冰封的国家，约 95% 的对外贸易靠海运。Sampo 号 1961–1987 年是国家破冰船，退役后由凯米市买下，1988 年起转型为旅游破冰船。<br><a class="cx-go" href="#cx-ice">阅读：破冰船与芬兰极地工业 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">Cruise + 接送</span><span class="c-val">€1,052 / 2人</span></div>
         <div class="cost-chip"><span class="c-label">摄影服务</span><span class="c-val">€60 / 2人</span></div>
@@ -1435,7 +1560,7 @@
   </div>
 
   <!-- DAY 3 -->
-  <div class="day-card has-image">
+  <div id="v1-day3" class="day-card has-image">
     <img class="day-image" src="https://images.unsplash.com/photo-1484815843298-2c13cbc1b66f?w=1200&q=80&auto=format" alt="Winter Campfire" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1577,6 +1702,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>圣诞老人在芬兰叫 Joulupukki（圣诞山羊），传说住在 Korvatunturi；1950 年 Eleanor Roosevelt 来访，北极圈旁的小木屋开启了这里的旅游。地上的北极圈标线只是大致位置，真正的北极圈每年约北移 15 m。<br><a class="cx-go" href="#cx-santa">阅读：圣诞老人和北极圈 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">Snowtrain</span><span class="c-val">€224 / 2人 · 已付</span></div>
         <div class="cost-chip"><span class="c-label">Ice Karting</span><span class="c-val">SGD 265.18 / 2人 · 已付</span></div>
@@ -1590,7 +1716,7 @@
   </div>
 
   <!-- DAY 4 -->
-  <div class="day-card has-image">
+  <div id="v1-day4" class="day-card has-image">
     <img class="day-image" src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/24/43/45/caption.jpg?w=1200&h=-1&s=1" alt="Korouoma Frozen Waterfall Hike" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1657,6 +1783,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>Korouoma 的冰瀑由峡谷崖壁流下的溪水和泉水冻结而成。晚餐的 Nili 以拉普兰食材为特色：驯鹿、冷水鱼、森林浆果（以当天菜单为准）。<br><a class="cx-go" href="#cx-night">阅读：极夜与冬季生活 · 冰瀑 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">冰瀑</span><span class="c-val">€290 / 2人 · 已付</span></div>
       </div>
@@ -1678,7 +1805,7 @@
 <section class="days-section">
 
   <!-- DAY 5 -->
-  <div class="day-card has-image">
+  <div id="v1-day5" class="day-card has-image">
     <img class="day-image" style="object-position: center top;" src="https://r.profitroom.com/northernlightsvillagesaariselka/images/gallery/thumbs/1024x650/9df1552f-9f4d-4c80-8cee-954316db56f9.jpg" alt="Northern Lights Village Aurora Cabin" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1748,6 +1875,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>萨里山 1/7 太阳不升出地平线（极夜最后几天），但约 09:27–15:06 有蓝色、粉色的暮光。这里属于 Inari 市，萨米家园区的一部分。<br><a class="cx-go" href="#cx-night">阅读：极夜与芬兰人的冬季生活 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">巴士</span><span class="c-val">€99.60 / 2人</span></div>
         <div class="cost-chip"><span class="c-label">NLV 2晚</span><span class="c-val">€1,288 · 已付清</span></div>
@@ -1757,7 +1885,7 @@
   </div>
 
   <!-- DAY 6 -->
-  <div class="day-card has-image">
+  <div id="v1-day6" class="day-card has-image">
     <img class="day-image" src="https://images.unsplash.com/photo-1562509749-cad7febb5052?w=1200&q=80&auto=format" alt="Snowmobile Arctic" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1810,6 +1938,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>冰钓是芬兰“每个人的权利”之一，但雪地摩托属于越野机动车，需要土地所有者许可或专用路线。晚上如果想试桑拿，记得 löyly 和冷热交替的安全提示。<br><a class="cx-go" href="#cx-sauna">阅读：芬兰桑拿文化 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">S3 雪地摩托&amp;冰钓</span><span class="c-val">€461.15 / 2人 · 已付</span></div>
         <div class="cost-chip"><span class="c-label">Igloo Sauna</span><span class="c-val">约 €105 · OPTIONAL</span></div>
@@ -1819,7 +1948,7 @@
   </div>
 
   <!-- DAY 7 -->
-  <div class="day-card has-image">
+  <div id="v1-day7" class="day-card has-image">
     <img class="day-image" src="https://images.unsplash.com/photo-1647591413051-3662ec03bfe8?w=1200&q=80&auto=format" alt="Husky Sled Dogs" loading="lazy">
     <div class="day-image-overlay"></div>
     <div class="day-card-body">
@@ -1882,6 +2011,7 @@
           </div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>哈士奇雪橇是 1980 年代由旅游业引入拉普兰的现代体验，并非萨米传统；萨米人冬季传统上以驯鹿或滑雪出行。玻璃屋同样是近二十多年兴起的北极旅游住宿。<br><a class="cx-go" href="#cx-night">阅读：极夜与芬兰人的冬季生活 →</a></div>
       <div class="costs">
         <div class="cost-chip"><span class="c-label">哈士奇 10km</span><span class="c-val">€355.87 / 2人 · 已付</span></div>
         <div class="cost-chip"><span class="c-label">IVL→HEL 机票</span><span class="c-val">CNY 3,530 / 2人</span></div>
@@ -1904,7 +2034,7 @@
 <section class="days-section">
 
   <!-- DAY 8 -->
-  <div class="day-card">
+  <div id="v1-day8" class="day-card">
     <div class="day-card-body">
       <div class="day-header">
         <div class="day-num c-gray">8</div>
@@ -1940,11 +2070,12 @@
           <div class="sched-text"><div class="sched-main">前往 HEL Airport</div></div>
         </div>
       </div>
+      <div class="cx-note cx"><span class="cx-nt">✦ 今日文化 · Culture Note</span>赫尔辛基 1812 年才成为首都；参议院广场是 Engel 设计的新古典主义建筑群。1917 年 12 月 6 日芬兰宣布独立。逛 Oodi 图书馆，感受芬兰的公共文化与设计。<br><a class="cx-go" href="#cx-helsinki">阅读：赫尔辛基与芬兰历史 →</a></div>
     </div>
   </div>
 
   <!-- DAY 9 -->
-  <div class="day-card">
+  <div id="v1-day9" class="day-card">
     <div class="day-card-body">
       <div class="day-header">
         <div class="day-num c-gray">9</div>
@@ -2937,6 +3068,82 @@ render();
 
 </section>
 
+<!-- ===== CULTURE ===== -->
+<section class="cx-section" id="culture">
+  <span class="section-label">文化</span>
+<div class="cx"><div class="cx-hero"><div class="cx-kicker">Beyond the Northern Lights</div><h2>北极圈文化与拉普兰生活</h2><div class="cx-en">Arctic Culture &amp; Stories</div><p>不止极光，了解北极圈的自然、文化与生活方式。出发前读一读，旅途中对照实际体验，会看到更多。</p><p style="font-size:12.5px;color:rgba(234,241,247,.6)">本板块只提供文化与旅行知识，不新增任何需付费或需前往的项目；行程、费用与预订状态以其他板块为准。</p><div class="cx-legend">内容标注：<span class="cx-k cx-k-sci">科学</span><span class="cx-k cx-k-his">历史</span><span class="cx-k cx-k-myth">民间传说</span><span class="cx-k cx-k-cus">文化习俗</span><span class="cx-k cx-k-tour">现代旅游</span><span class="cx-k cx-k-tip">旅行礼仪</span></div></div><nav class="cx-toc" aria-label="文化板块目录"><a href="#cx-sami"><b>01</b>萨米人：北极圈原住民<small>Sámi Culture</small></a><a href="#cx-aurora"><b>02</b>极光的科学与传说<small>Northern Lights & Mythology</small></a><a href="#cx-sauna"><b>03</b>芬兰桑拿文化<small>Finnish Sauna Culture</small></a><a href="#cx-food"><b>04</b>拉普兰饮食文化<small>Taste of Lapland</small></a><a href="#cx-santa"><b>05</b>圣诞老人和北极圈<small>Santa Claus & Arctic Circle</small></a><a href="#cx-ice"><b>06</b>破冰船与芬兰极地工业<small>Icebreakers & Arctic Engineering</small></a><a href="#cx-night"><b>07</b>极夜与芬兰人的冬季生活<small>Polar Night & Nordic Lifestyle</small></a><a href="#cx-helsinki"><b>08</b>赫尔辛基与芬兰历史<small>Helsinki, History & Nordic Design</small></a><a href="#cx-foodguide"><b>✦</b>芬兰美食图鉴<small>Food Guide</small></a><a href="#cx-words"><b>✦</b>芬兰关键词<small>Finnish Keywords</small></a></nav><article class="cx-mod" id="cx-sami"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/SIIDA_Inari%2C_Suomi_Finland_2013-03-10_001.jpg/960px-SIIDA_Inari%2C_Suomi_Finland_2013-03-10_001.jpg" alt="因纳里 Siida 萨米博物馆与自然中心的冬季外观" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>Siida 萨米博物馆与自然中心（Inari） · 图：Manfred Werner - Tsui · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:SIIDA_Inari,_Suomi_Finland_2013-03-10_001.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">01</div><h3>萨米人：北极圈原住民<span class="cx-en">Sámi Culture</span></h3></div><p class="cx-lede">萨米人（Sámi）是在欧盟范围内唯一被正式承认的原住民族。他们的传统生活区域叫 Sápmi，不是一个国家，而是一片跨越四国北部的文化地域。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-his">历史</span>Sápmi 横跨挪威、瑞典、芬兰和俄罗斯（科拉半岛）北部。</li><li><span class="cx-k cx-k-his">历史</span>据芬兰萨米议会，芬兰约有 1 万名萨米人，其中六成以上住在传统“萨米家园区”（Enontekiö、Inari、Utsjoki 及 Sodankylä 北部）之外。</li><li><span class="cx-k cx-k-cus">文化习俗</span>芬兰境内使用三种萨米语：北萨米语、因纳里萨米语、斯科尔特萨米语，三者都属于濒危语言。</li><li><span class="cx-k cx-k-cus">文化习俗</span>驯鹿放牧是萨米传统生计之一，但在芬兰并非萨米人专属：居住在驯鹿放牧区的欧洲经济区公民都可以拥有驯鹿。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Gákti 是萨米传统服饰，颜色、花纹与饰物可以看出穿着者来自哪个地区，有时甚至是哪个家族。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>Joik 是萨米传统吟唱。萨米人常说：一首 joik 不是“关于”某个人，而是“属于”那个人，像是用声音描绘他本身。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>现代萨米人的生活</h5><p>今天的萨米人生活在城市和乡村，从事各种职业；驯鹿放牧、手工艺（duodji）与语言复兴同时延续。芬兰萨米议会设在 Inari 的 Sajos 文化中心，2 月 6 日是萨米民族日（纪念 1917 年在特隆赫姆召开的首届萨米大会）。</p>
+<h5>拉普兰文化 ≠ 萨米文化</h5><p>“拉普兰”（Lappi）是芬兰最北的行政区和地理名称，居民大多是芬兰人；萨米文化只是其中的一部分。很多拉普兰旅游元素（圣诞老人、哈士奇、玻璃屋）是现代旅游业的产物，与萨米传统无关。</p>
+<h5>尊重原住民文化 · 旅行礼仪</h5><ul class="cx-ul">
+<li>未经同意不要拍摄萨米人的私人活动、家庭或驯鹿围栏工作。</li>
+<li>不要购买或穿戴仿制的 gákti 当作“民族风戏服”。萨米议会指出，穿着萨米服饰的权利与穿着者的萨米背景相关。</li>
+<li>不是所有驯鹿体验都是萨米文化体验，不要默认一个驯鹿农场就代表萨米传统。</li>
+<li>想深入了解，可以参考萨米议会制定的《负责任且合乎伦理的萨米旅游原则》（2018）。</li></ul>
+<div class="cx-aside"><b>延伸阅读（非本次行程）</b> · Inari 的 <a href="https://siida.fi/en/" target="_blank" rel="noopener">Siida 萨米博物馆与自然中心</a>，位于萨里山以北约 70 km，仅作文化参考，不加入本次正式行程。</div><figure class="cx-fig cx-fig-map"><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/LocationSapmi.png" alt="Sápmi 萨米传统文化地域示意地图" loading="lazy" decoding="async" width="960" height="934" referrerpolicy="no-referrer"><figcaption>Sápmi 地域示意地图 · 图：Rogper at English Wikipedia · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:LocationSapmi.png" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day5"><b>Day 5 · 1/7</b>Saariselkä · 萨米家园区所在的 Inari 市</a><a class="cx-trip" href="#v1-day6"><b>Day 6 · 1/8</b>拉普兰荒野 · 雪地摩托</a><a class="cx-trip" href="#v1-day4"><b>Day 4 · 1/6</b>驯鹿料理 · Nili</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://samediggi.fi/en/about-us/" target="_blank" rel="noopener">Sámi Parliament in Finland · About us</a></li><li><a href="https://samediggi.fi/en/areas-of-expertise/livelihoods-justice-and-environment/responsible-sami-tourism/" target="_blank" rel="noopener">Sámi Parliament · Responsible Sámi tourism</a></li><li><a href="https://matkailu.samediggi.fi/en/sanasto/reindeer-owner/" target="_blank" rel="noopener">Sámi Parliament · Reindeer owner（旅游词汇）</a></li><li><a href="https://finland.fi/life-society/integral-to-the-culture-sami-languages-stay-vibrant-in-finland/" target="_blank" rel="noopener">ThisisFINLAND · Sámi languages</a></li><li><a href="https://polarpedia.eu/en/gakti/" target="_blank" rel="noopener">Polarpedia · Gákti</a></li><li><a href="https://nordics.info/show/artikel/yoiking" target="_blank" rel="noopener">nordics.info · Yoiking</a></li><li><a href="https://siida.fi/en/" target="_blank" rel="noopener">Siida</a></li></ul></div></div></article><article class="cx-mod" id="cx-aurora"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2014-Aurora-KIlpisj%C3%A4rvi-Schweiger-2-new.jpg/960px-2014-Aurora-KIlpisj%C3%A4rvi-Schweiger-2-new.jpg" alt="芬兰拉普兰 Kilpisjärvi 上空的绿色极光" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>Kilpisjärvi 上空的极光 · 图：Mountain-Goat-57 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:2014-Aurora-KIlpisj%C3%A4rvi-Schweiger-2-new.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">02</div><h3>极光的科学与传说<span class="cx-en">Northern Lights & Mythology</span></h3></div><p class="cx-lede">芬兰语把极光叫 Revontulet，字面意思是“狐狸之火”。它既是一种可以用物理学解释的现象，也在北方各民族中留下了不同的故事。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-sci">科学</span>极光来自太阳：太阳风中的带电粒子被地球磁场引导到两极附近，在高层大气中与氧原子、氮分子碰撞，把能量以光的形式释放出来。</li><li><span class="cx-k cx-k-sci">科学</span>颜色取决于“撞到了什么、在多高”：约 100–200 km 的氧产生最常见的绿色；200 km 以上的氧产生红色；底部边缘的粉紫色来自氮。</li><li><span class="cx-k cx-k-sci">科学</span>肉眼在暗处主要靠视杆细胞，几乎分辨不出颜色，所以弱极光常看起来像灰白色的云；相机长曝光会累积光线，拍出来比肉眼鲜艳。</li><li><span class="cx-k cx-k-myth">民间传说</span>芬兰民间传说：一只狐狸在北方的雪原上奔跑，尾巴扫过雪地和山丘，溅起的火花飞上天空，就成了“狐狸之火”。</li><li><span class="cx-k cx-k-cus">文化习俗</span>不同民族的理解各不相同，不应混为一谈：这里只介绍芬兰语 Revontulet 的狐狸传说，萨米人对极光有自己的传统观念与禁忌。</li></ul><div class="cx-svgw"><svg class="cx-svg" viewBox="0 0 640 300" role="img" aria-label="极光形成示意图：太阳风带电粒子沿地磁场进入高层大气，与氧、氮碰撞发光">
+<defs><radialGradient id="cxSun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE29A"/><stop offset="1" stop-color="#F2B36B"/></radialGradient></defs>
+<circle cx="40" cy="150" r="70" fill="url(#cxSun)"/>
+<text x="28" y="255" class="t">太阳</text>
+<g class="wind"><path d="M120 110 C 200 100, 250 120, 330 112"/><path d="M120 150 C 200 145, 250 155, 330 150"/><path d="M120 190 C 200 200, 250 185, 330 190"/></g>
+<text x="150" y="88" class="t">① 太阳风：带电粒子（电子、质子）</text>
+<circle cx="470" cy="150" r="58" class="earth"/>
+<g class="field"><path d="M470 92 C 380 60, 380 240, 470 208"/><path d="M470 92 C 560 60, 560 240, 470 208"/><path d="M470 92 C 330 20, 330 280, 470 208"/><path d="M470 92 C 610 20, 610 280, 470 208"/></g>
+<ellipse cx="470" cy="96" rx="26" ry="7" class="oval"/>
+<text x="632" y="38" class="t" text-anchor="end">② 地磁场把粒子导向两极</text>
+<text x="502" y="84" class="t s">极光椭圆带</text>
+<text x="632" y="282" class="t" text-anchor="end">③ 在约 100–300 km 高空与氧、氮碰撞发光</text>
+</svg></div><div class="cx-fun"><b>✦ 趣味知识</b>据芬兰气象研究所（FMI），在北部拉普兰（Kilpisjärvi–Utsjoki 一带），只要天空足够晴朗，约四个夜晚里有三个能见到极光；萨里山所在的中部拉普兰约为一半的夜晚。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>为什么 Kp 指数高不是唯一条件</h5><ul class="cx-ul">
+<li><b>云量最关键</b>：极光发生在约 100 km 以上的高空，云层在几公里高，只要有云就会挡住。</li>
+<li><b>Kp 是全球性的 3 小时指数</b>：拉普兰本身就位于极光椭圆带附近，不需要很高的 Kp 也常有极光；FMI 在芬兰使用本地磁力计数据（R 指数）判断当下的可见概率。</li>
+<li><b>光污染</b>：远离城市和路灯，眼睛适应黑暗 15–20 分钟后，能看到的细节会多很多。</li>
+<li><b>时间</b>：只要天黑、天晴，整夜都有可能出现，耐心等待很重要。</li></ul>
+<h5>肉眼 vs 长曝光</h5><div class="cx-compare"><div><b>👁 肉眼</b><p>弱极光像淡灰白色的光带或“会动的云”；强烈时能清楚看到绿色，偶尔有粉紫色边缘和快速舞动。</p></div><div><b>📷 相机 / 手机夜景</b><p>数秒曝光把光线累积起来，颜色更饱和、更亮。看到照片和现场不同是正常的，不代表照片“造假”。</p></div></div><div class="cx-svgw"><svg class="cx-svg" viewBox="0 0 640 230" role="img" aria-label="极光颜色与高度：红色约200公里以上氧原子；绿色约100到200公里氧原子；底部粉紫色约100公里以下氮">
+<rect x="0" y="10" width="640" height="60" class="l-red"/><rect x="0" y="70" width="640" height="90" class="l-green"/><rect x="0" y="160" width="640" height="40" class="l-pink"/>
+<text x="16" y="46" class="t">约 200 km 以上 · <tspan class="b">红色</tspan> · 氧原子（稀薄高空，较少见）</text>
+<text x="16" y="120" class="t">约 100–200 km · <tspan class="b">绿色</tspan> · 氧原子（最常见）</text>
+<text x="16" y="186" class="t">约 100 km 以下边缘 · <tspan class="b">粉紫色</tspan> · 氮分子</text>
+<line x1="0" y1="215" x2="640" y2="215" class="ground"/><text x="530" y="228" class="t s">地面</text>
+</svg></div></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day1"><b>Day 1 · 1/3</b>1/3 小团追极光</a><a class="cx-trip" href="#v1-day3"><b>Day 3 · 1/5</b>1/5 Apukka Snowtrain 极光营地</a><a class="cx-trip" href="#v1-day5"><b>Day 5 · 1/7</b>1/7–1/9 NLV 玻璃屋</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://en.ilmatieteenlaitos.fi/northern-lights" target="_blank" rel="noopener">FMI · Northern lights</a></li><li><a href="https://en.ilmatieteenlaitos.fi/auroras-in-finland" target="_blank" rel="noopener">FMI · Auroras in Finland</a></li><li><a href="https://en.ilmatieteenlaitos.fi/auroras-and-space-weather" target="_blank" rel="noopener">FMI · Auroras and space weather</a></li><li><a href="https://science.nasa.gov/sun/auroras/" target="_blank" rel="noopener">NASA · Auroras</a></li><li><a href="https://science.nasa.gov/image-article/apod-2025-december-12-northern-fox-fires/" target="_blank" rel="noopener">NASA APOD · Northern Fox Fires</a></li><li><a href="https://www.visitfinland.com/en/things-to-do/northern-lights/" target="_blank" rel="noopener">Visit Finland · Northern lights</a></li><li><a href="https://earthsky.org/earth/will-you-see-colors-in-an-aurora/" target="_blank" rel="noopener">EarthSky · Colors in an aurora</a></li></ul></div></div></article><article class="cx-mod" id="cx-sauna"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Smoke_sauna_Muuratsalo_Experimental_House.jpg/960px-Smoke_sauna_Muuratsalo_Experimental_House.jpg" alt="于韦斯屈莱 Muuratsalo 实验住宅的烟熏桑拿小屋" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>Alvar Aalto 设计的 Muuratsalo 实验住宅烟熏桑拿 · 图：Antti Leppänen · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Smoke_sauna_Muuratsalo_Experimental_House.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">03</div><h3>芬兰桑拿文化<span class="cx-en">Finnish Sauna Culture</span></h3></div><p class="cx-lede">在芬兰，桑拿不是奢侈的水疗项目，而是家庭与社交生活的一部分。“芬兰桑拿文化”于 2020 年列入联合国教科文组织人类非物质文化遗产代表作名录。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-cus">文化习俗</span>芬兰约有 300 万个桑拿（官方数字在 300 万至 330 万之间），而全国人口约 560 万。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Löyly：把水泼到加热的石头上升起的蒸汽与热感，UNESCO 将其描述为“桑拿的灵魂（spirit）”。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Vihta / Vasta：用新鲜桦树枝扎成的枝束，轻拍身体促进血液循环；叫 vihta 还是 vasta 因地区而异，芬兰人自己也常为此争论。</li><li><span class="cx-k cx-k-cus">文化习俗</span>常见类型：木柴桑拿、电桑拿（酒店多为电加热）、烟熏桑拿（savusauna，没有烟囱，烧好后让烟散出再进入）。</li><li><span class="cx-k cx-k-cus">文化习俗</span>桑拿后用新雪擦身或跳进冰洞降温，是芬兰冬季的传统做法。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>桑拿在芬兰很普遍，很多公寓楼都有共用桑拿，许多家庭和夏季木屋也自带桑拿。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>基本礼仪</h5><ul class="cx-ul">
+<li>进入前先冲澡，被视为基本礼貌。</li>
+<li>公共桑拿常男女分开，门口会标示男 / 女 / 混合（sekasauna）；穿泳衣或围毛巾通常都可以，按场所规定。</li>
+<li>私人桑拿（如度假村可预约的私享桑拿）可以按自己节奏，泼水前可先问同行人是否同意。</li></ul>
+<h5>极寒冷热交替 · 安全提示</h5><ul class="cx-ul">
+<li>桑拿前不要吃大餐、不要饮酒。</li>
+<li>有心脏病或高血压的人应避免冷水浴，冷热交替前请先咨询医生。</li>
+<li>冰面湿滑，出入冰洞要扶好扶手，不要单独行动；量力而行，觉得不适立即停止。</li>
+<li>多补水；从室外回到桑拿时注意脚下结冰。</li></ul><figure class="cx-fig cx-fig-sm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hole_in_the_ice_on_Vatioja_in_Muonio%2C_Finland%2C_2019_January.jpg/960px-Hole_in_the_ice_on_Vatioja_in_Muonio%2C_Finland%2C_2019_January.jpg" alt="芬兰拉普兰冬季冰面上开凿的冰洞" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>冰面上的冰洞（Pallastunturi，Muonio，1 月） · 图：Ximonic (Simo Räsänen) · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Hole_in_the_ice_on_Vatioja_in_Muonio,_Finland,_2019_January.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day5"><b>Day 5 · 1/7</b>NLV Igloo Sauna &amp; Hot Tub（可选，未预订）</a><a class="cx-trip" href="#v1-day6"><b>Day 6 · 1/8</b>1/8 傍晚可选桑拿</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596" target="_blank" rel="noopener">UNESCO · Sauna culture in Finland</a></li><li><a href="https://finland.fi/life-society/bare-facts-of-the-sauna/" target="_blank" rel="noopener">ThisisFINLAND · Bare facts of the sauna</a></li><li><a href="https://www.visitfinland.com/en/articles/10-sauna-tips-for-beginners/" target="_blank" rel="noopener">Visit Finland · 10 sauna tips for beginners</a></li><li><a href="https://finland.fi/emoji/sauna-whisk/" target="_blank" rel="noopener">ThisisFINLAND · Sauna whisk</a></li></ul></div></div></article><article class="cx-mod" id="cx-food"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Poronk%C3%A4ristys.jpg/960px-Poronk%C3%A4ristys.jpg" alt="炖炒驯鹿肉配土豆泥与越橘酱" loading="lazy" decoding="async" width="960" height="768" referrerpolicy="no-referrer"><figcaption>Poronkäristys：驯鹿肉配土豆泥与越橘 · 图：Htm · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">04</div><h3>拉普兰饮食文化<span class="cx-en">Taste of Lapland</span></h3></div><p class="cx-lede">拉普兰的饮食围绕着“北方能长出、能养活、能保存下来的东西”：自由放牧的驯鹿、冷水鱼、森林里的浆果和蘑菇。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-cus">文化习俗</span>驯鹿在芬兰北部的天然牧场上自由放牧，是这里最有代表性的肉类；“拉普兰驯鹿肉”（Lapin Poron liha）是欧盟原产地保护（PDO）产品。</li><li><span class="cx-k cx-k-cus">文化习俗</span>漫长冬季让保存技术很重要：风干、盐渍、冷熏等方法至今仍在使用，例如驯鹿干肉、冷熏驯鹿肉也都有 PDO 保护。</li><li><span class="cx-k cx-k-cus">文化习俗</span>北极红点鲑、白鲑、三文鱼等冷水鱼，以及云莓、越橘、蓝莓和森林蘑菇，都是常见的本地食材。</li><li><span class="cx-k cx-k-cus">文化习俗</span>传统拉普兰料理偏家常、扎实（如炖炒驯鹿肉）；现代北欧料理则强调本地、季节性食材与简洁的摆盘。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>Leipäjuusto（面包奶酪）在萨米传统中会切块放进咖啡里一起喝。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>本次行程的餐厅可能遇到的本地食材</h5><p>Nili（1/6）、Gustav Kitchen &amp; Bar 与 Arctic Restaurant（1/5 二选一）、Taiga（walk-in 备选）都以拉普兰 / 北欧食材为特色，菜单中可能出现驯鹿、北极红点鲑、三文鱼、浆果等食材。<b>具体菜品以当天菜单为准</b>；此处只是食材参考，不代表已点餐或已预订任何套餐，餐厅预订状态以「预订与待办」为准。</p>
+<p>完整的食物介绍见下方「芬兰美食图鉴」。</p></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day3"><b>Day 3 · 1/5</b>1/5 晚餐 Arctic / Gustav 二选一</a><a class="cx-trip" href="#v1-day4"><b>Day 4 · 1/6</b>1/6 Ravintola Nili</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/" target="_blank" rel="noopener">Visit Finland · Traditional and iconic foods</a></li><li><a href="https://paliskunnat.fi/reindeer/reindeer-food/pdo-status/" target="_blank" rel="noopener">Reindeer Herders’ Association · PDO status</a></li><li><a href="https://www.ruokavirasto.fi/en/foodstuffs/food-sector/ainesosat-ja-sisalto/scheme-for-registration-of-names/" target="_blank" rel="noopener">Ruokavirasto · Protected names scheme</a></li></ul></div></div></article><article class="cx-mod" id="cx-santa"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Arctic_Circle_marker_Santa_Claus_Village_Rovaniemi_2022-09-15_01.jpg/960px-Arctic_Circle_marker_Santa_Claus_Village_Rovaniemi_2022-09-15_01.jpg" alt="罗瓦涅米圣诞老人村的北极圈标志" loading="lazy" decoding="async" width="960" height="643" referrerpolicy="no-referrer"><figcaption>圣诞老人村的北极圈标志（Commons 说明：并不精确位于北极圈上） · 图：Leonhard Lenz · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Arctic_Circle_marker_Santa_Claus_Village_Rovaniemi_2022-09-15_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">05</div><h3>圣诞老人和北极圈<span class="cx-en">Santa Claus & Arctic Circle</span></h3></div><p class="cx-lede">芬兰的圣诞老人叫 Joulupukki，字面意思是“圣诞山羊”。圣诞老人住在拉普兰，是民间传说与 20 世纪旅游业共同塑造的故事。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-myth">民间传说</span>传说中圣诞老人住在 Korvatunturi（“耳朵山”，korva = 耳朵），一座位于 Savukoski、海拔 483 m、山顶正好在芬俄边境上的山丘。</li><li><span class="cx-k cx-k-his">历史</span>1927 年，芬兰电台主持人 Markus Rautio（“Markus 叔叔”）在节目中宣布圣诞老人住在 Korvatunturi，这个说法从此流传开来。</li><li><span class="cx-k cx-k-his">历史</span>1950 年夏天，美国前第一夫人 Eleanor Roosevelt 访问罗瓦涅米，当地在北极圈旁不到两周就建起一座小木屋迎接她，这被视为吸引游客到北极圈的开端。</li><li><span class="cx-k cx-k-tour">现代旅游</span>1985 年圣诞老人的“办公室”在罗瓦涅米设立，此后逐渐形成今天的圣诞老人村与圣诞老人邮局。</li><li><span class="cx-k cx-k-sci">科学</span>北极圈是“能看到极昼 / 极夜的最南纬线”，目前约在北纬 66°33′46″。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>圣诞老人村地面上的北极圈标线只是“大致位置”的标记：真正的北极圈会随地轴倾角变化而移动，目前每年约向北移动 15 m。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>极昼、极夜与地轴倾角</h5><p>地球自转轴相对公转轨道倾斜约 23.4°。冬至前后，北极圈以北的地区会有至少一天太阳完全不升起（极夜），夏至前后则至少一天太阳不落（极昼）。北极圈纬度 ≈ 90° − 倾角；倾角以约 4 万年的周期缓慢变化，所以北极圈的位置也在缓慢移动。</p><div class="cx-svgw"><svg class="cx-svg" viewBox="0 0 640 240" role="img" aria-label="地轴倾角与北极圈：地轴倾斜约23.4度，北极圈纬度约等于90度减去倾角">
+<circle cx="200" cy="120" r="90" class="earth"/>
+<line x1="163" y1="36" x2="237" y2="204" class="axis"/>
+<ellipse cx="200" cy="70" rx="68" ry="12" class="circle"/>
+<line x1="110" y1="120" x2="290" y2="120" class="eq"/>
+<text x="242" y="30" class="t">地轴（倾斜约 23.4°）</text>
+<text x="275" y="66" class="t">北极圈 ≈ 90° − 23.4° ≈ 66.6°N</text>
+<text x="300" y="124" class="t s">赤道</text>
+<text x="330" y="160" class="t">倾角以约 4 万年周期缓慢变化</text>
+<text x="330" y="182" class="t">北极圈目前每年约北移 15 m</text>
+</svg></div>
+<p class="cx-small">罗瓦涅米市区（约北纬 66.5°）其实在北极圈以南一点点，所以即使在 1 月初，这里每天仍有约 3 小时太阳。</p></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day3"><b>Day 3 · 1/5</b>1/5 圣诞老人村 + 冰上卡丁车</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://finland.fi/christmas/laying-claim-to-claus/" target="_blank" rel="noopener">ThisisFINLAND · Laying claim to Claus</a></li><li><a href="https://finland.fi/christmas/yes-santa-claus-is-from-finland-ten-top-facts-about-father-christmas/" target="_blank" rel="noopener">ThisisFINLAND · Santa Claus is from Finland</a></li><li><a href="https://santaclausvillage.info/info-and-tips/roosevelt-cottage/" target="_blank" rel="noopener">Santa Claus Village · Roosevelt Cottage</a></li><li><a href="https://www.visitrovaniemi.fi/love/arctic-circle/" target="_blank" rel="noopener">Visit Rovaniemi · Arctic Circle</a></li><li><a href="https://www.visitrovaniemi.fi/love/santa-claus-magic-of-christmas/" target="_blank" rel="noopener">Visit Rovaniemi · Santa Claus</a></li><li><a href="https://lapinkavijat.rovaniemi.fi/lapinportti/GatetoLapland/korvatunturi_eng.htm" target="_blank" rel="noopener">Rovaniemi · Korvatunturi</a></li><li><a href="https://www.ebsco.com/research-starters/geography-and-cartography/arctic-circle/" target="_blank" rel="noopener">EBSCO · Arctic Circle</a></li></ul></div></div></article><article class="cx-mod" id="cx-ice"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Icebreaker_Sampo_2010.jpg/960px-Icebreaker_Sampo_2010.jpg" alt="停靠在凯米港的 Sampo 破冰船" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>Sampo 破冰船，凯米港 · 图：Str4nd · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Icebreaker_Sampo_2010.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">06</div><h3>破冰船与芬兰极地工业<span class="cx-en">Icebreakers & Arctic Engineering</span></h3></div><p class="cx-lede">波罗的海北部的波的尼亚湾（Bothnian Bay）几乎每年冬天都会结冰。对一个对外贸易高度依赖海运的国家来说，破冰船是冬天的生命线。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-sci">科学</span>波的尼亚湾海水盐度低、冬季气温低，海冰形成早、持续久；芬兰政府称芬兰是世界上唯一一个冬季所有港口都可能被冰封的国家。</li><li><span class="cx-k cx-k-his">历史</span>芬兰约 95% 的对外贸易经由海运（芬兰政府及业界数据），冬季航运依赖国家组织的破冰服务。</li><li><span class="cx-k cx-k-his">历史</span>据芬兰业界统计，全球约 80% 的破冰船由芬兰企业设计、约 60% 在芬兰船厂建造；赫尔辛基船厂建造的破冰船数量居世界首位。</li><li><span class="cx-k cx-k-sci">科学</span>破冰原理：加固的倾斜船首冲上冰面，用船体自身重量把冰压碎；强大动力与船体形状、螺旋桨水流把碎冰推开；有些船还会从船体下部喷出压缩空气减少摩擦。</li><li><span class="cx-k cx-k-his">历史</span>Sampo 号 1960 年在赫尔辛基 Wärtsilä 船厂下水、1961 年交付，1961–1987 年为芬兰国家破冰船；1987 年由凯米市买下，1988 年起转型为旅游破冰船。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>“双向破冰船”（double-acting）可以倒着航行破冰：船尾朝前，用螺旋桨把厚冰“铣”碎，这项技术也来自芬兰。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>冰上行走与冰海漂浮的安全保障</h5><p>Sampo 巡航中的冰海漂浮使用专业的救生服（survival suit），在冰冷海水中也能保暖并保持浮起；冰上行走在船员和向导组织下进行。请务必听从船方指示，不要自行离开指定区域。</p><div class="cx-svgw"><svg class="cx-svg" viewBox="0 0 640 250" role="img" aria-label="破冰船原理示意图：倾斜船首冲上冰面，用船体重量把冰压碎，螺旋桨与船体形状把碎冰推开">
+<rect x="0" y="150" width="640" height="100" class="sea"/>
+<path d="M300 150 L640 150 L640 175 L300 175 Z" class="ice"/>
+<path d="M330 150 l12 25 M380 150 l-8 25 M420 150 l10 25" class="crack"/>
+<path d="M40 110 L250 110 L330 146 L300 196 L60 196 Q40 196 40 176 Z" class="hull"/>
+<rect x="110" y="70" width="90" height="40" class="cabin"/><rect x="130" y="45" width="40" height="25" class="cabin"/>
+<circle cx="70" cy="205" r="9" class="prop"/>
+<path d="M285 92 v40" class="arrow"/><path d="M279 124 l6 10 l6 -10" class="arrowh"/>
+<text x="232" y="84" class="t">② 船体重量向下压碎冰层</text>
+<text x="350" y="120" class="t">① 倾斜加固的船首冲上冰面</text>
+<text x="350" y="205" class="t">③ 船体形状 + 螺旋桨水流把碎冰推开</text>
+<text x="20" y="238" class="t s">示意图，非比例</text>
+</svg></div></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day2"><b>Day 2 · 1/4</b>1/4 Sampo Icebreaker</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://www.icebreaking.com/history-of-sampo-icebreaker/" target="_blank" rel="noopener">Icebreaker Sampo · History</a></li><li><a href="https://www.icebreaking.com/icebreaker-sampo-cruise/" target="_blank" rel="noopener">Icebreaker Sampo · Cruise</a></li><li><a href="https://www.portofhelsinki.fi/en/kaija/columns/finland-is-a-unique-country-icebreaking-must-function/" target="_blank" rel="noopener">Port of Helsinki · Finland is a unique country</a></li><li><a href="https://www.wartsila.com/encyclopedia/term/icebreaker" target="_blank" rel="noopener">Wärtsilä · Icebreaker</a></li><li><a href="https://finland.fi/business-innovation/an-ice-breaking-experience/" target="_blank" rel="noopener">ThisisFINLAND · An ice-breaking experience</a></li><li><a href="https://www.wilsoncenter.org/article/icebreaking-explained-finland-europes-icebreaker-superpower" target="_blank" rel="noopener">Wilson Center · Icebreaking explained</a></li></ul></div></div></article><article class="cx-mod" id="cx-night"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Korouoma_Canyon%2C_Lapland_03.jpg/960px-Korouoma_Canyon%2C_Lapland_03.jpg" alt="Posio 的 Korouoma 峡谷冬景" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>Korouoma 峡谷（Posio） · 图：Ninara · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Korouoma_Canyon,_Lapland_03.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">07</div><h3>极夜与芬兰人的冬季生活<span class="cx-en">Polar Night & Nordic Lifestyle</span></h3></div><p class="cx-lede">Kaamos（极夜）不是“全天漆黑”。即使太阳不升起，中午前后仍有几个小时柔和的蓝色与粉色天光，这正是北极冬天最独特的光线。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-sci">科学</span>Kaamos 指太阳不升出地平线的极夜时期，只出现在北极圈以北：芬兰最北的 Utsjoki 约两个月，Sodankylä 只有约 4 天。</li><li><span class="cx-k cx-k-sci">科学</span>Blue Hour（蓝调时刻）：太阳在地平线下方不远时，天空呈现深浅不同的蓝色，雪地也被染成蓝色，是冬季拍照的好时机。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Sisu：芬兰文化中的核心概念，指面对逆境时的决心、勇气与坚持，词根带有“内在”的意思。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Jokaisenoikeudet（每个人的权利）：任何人都可以在自然中步行、滑雪、骑行，采摘野生浆果与蘑菇，临时露营，以及用钓竿垂钓和冰钓。</li><li><span class="cx-k cx-k-tour">现代旅游</span>哈士奇雪橇是 1980 年代由旅游业引入拉普兰的；萨米议会指出，狗拉雪橇在芬兰从来不是传统交通方式，萨米人冬季传统上以驯鹿或滑雪出行。</li></ul><div class="cx-fun"><b>✦ 趣味知识</b>芬兰约有 50 万座度假木屋（mökki），很多家庭夏天在湖边木屋里过“没有网络也没关系”的生活。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>1 月初的实际日照（按天文算法估算）</h5><div class="cx-svgw"><svg class="cx-svg" viewBox="0 0 660 220" role="img" aria-label="行程中三地的日照对比"><line x1="70" y1="22" x2="70" y2="182" class="grid"/><text x="70" y="16" class="t s" text-anchor="middle">07:00</text><line x1="126" y1="22" x2="126" y2="182" class="grid"/><line x1="182" y1="22" x2="182" y2="182" class="grid"/><text x="182" y="16" class="t s" text-anchor="middle">09:00</text><line x1="238" y1="22" x2="238" y2="182" class="grid"/><line x1="294" y1="22" x2="294" y2="182" class="grid"/><text x="294" y="16" class="t s" text-anchor="middle">11:00</text><line x1="350" y1="22" x2="350" y2="182" class="grid"/><line x1="406" y1="22" x2="406" y2="182" class="grid"/><text x="406" y="16" class="t s" text-anchor="middle">13:00</text><line x1="462" y1="22" x2="462" y2="182" class="grid"/><line x1="518" y1="22" x2="518" y2="182" class="grid"/><text x="518" y="16" class="t s" text-anchor="middle">15:00</text><line x1="574" y1="22" x2="574" y2="182" class="grid"/><line x1="630" y1="22" x2="630" y2="182" class="grid"/><text x="630" y="16" class="t s" text-anchor="middle">17:00</text><text x="0" y="47" class="t s">罗瓦涅米 1/5</text><rect x="194" y="34" width="354" height="18" rx="4" class="tw"/><rect x="287" y="34" width="169" height="18" rx="4" class="sunb"/><text x="194" y="68" class="t s">日出 10:52 · 日落 13:53 · 约 3 小时</text><text x="0" y="99" class="t s">萨里山 1/7</text><rect x="207" y="86" width="316" height="18" rx="4" class="tw"/><text x="207" y="120" class="t s">太阳不升出地平线 · 暮光约 09:27–15:06</text><text x="0" y="151" class="t s">赫尔辛基 1/10</text><rect x="147" y="138" width="457" height="18" rx="4" class="tw"/><rect x="199" y="138" width="355" height="18" rx="4" class="sunb"/><text x="147" y="172" class="t s">日出 09:18 · 日落 15:38 · 约 6 小时 20 分</text><rect x="70" y="196" width="14" height="10" rx="2" class="sunb"/><text x="90" y="205" class="t s">太阳在地平线以上</text><rect x="230" y="196" width="14" height="10" rx="2" class="tw"/><text x="250" y="205" class="t s">民用暮光（天空明亮、可不开灯活动）</text></svg></div>
+<p class="cx-small">按标准大气折射与理想地平线计算，实际会受山丘地形和天气影响。萨里山约 1/8 起才重新出现短暂的日出（约 11:59–12:35），所以我们在那里的 1/7 正好是极夜的最后几天。</p>
+<h5>每个人的权利 · 也有边界</h5><ul class="cx-ul">
+<li>不得打扰他人，露营需与住宅保持合理距离；国家公园只能在指定地点露营。</li>
+<li>未经土地所有者许可，不得生火、砍树或取用枯倒木。</li>
+<li>越野机动车（包括雪地摩托）不在“每个人的权利”之内：离开指定路线需土地所有者许可，使用雪地摩托道需购买路线许可。</li>
+<li>打猎和部分水域的钓鱼需要许可证。</li></ul>
+<h5>冰瀑如何形成</h5><p>Korouoma 峡谷崖壁上流下的小溪和泉水在冬天结冰，形成一道道冰瀑，并一直冻到晚春；降水和霜冻情况决定了每年冰瀑的数量与形状。部分冰瀑主要由泉水补给，因而带有蓝色。</p>
+<h5>玻璃屋与北极旅游产业</h5><p>躺在床上看极光的玻璃屋是近二十多年发展起来的北极旅游住宿。萨里山附近的 Kakslauttanen 度假村称自己在 1999 年建造了世界上第一批玻璃屋；如今芬兰拉普兰已有许多类似住宿，包括我们入住的 NLV Aurora Cabin。</p><figure class="cx-fig cx-fig-sm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Saariselk%C3%A4%2C_Finland_%2815620908878%29.jpg/960px-Saariselk%C3%A4%2C_Finland_%2815620908878%29.jpg" alt="萨里山的冬季景色" loading="lazy" decoding="async" width="960" height="654" referrerpolicy="no-referrer"><figcaption>萨里山（Saariselkä） · 图：Ninara from Helsinki, Finland · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Saariselk%C3%A4,_Finland_(15620908878).jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day4"><b>Day 4 · 1/6</b>1/6 Korouoma 冰瀑徒步</a><a class="cx-trip" href="#v1-day5"><b>Day 5 · 1/7</b>1/7 NLV 玻璃屋</a><a class="cx-trip" href="#v1-day6"><b>Day 6 · 1/8</b>1/8 雪地摩托 &amp; 冰钓</a><a class="cx-trip" href="#v1-day7"><b>Day 7 · 1/9</b>1/9 Husky Safari</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://finland.fi/life-society/when-the-sun-doesnt-rise-in-northern-finland/" target="_blank" rel="noopener">ThisisFINLAND · When the sun doesn’t rise</a></li><li><a href="https://finland.fi/arts-culture/sisu-within-finnish-key-life-love-success/" target="_blank" rel="noopener">ThisisFINLAND · Sisu</a></li><li><a href="https://www.luontoon.fi/en/articles/everymans-rights" target="_blank" rel="noopener">Metsähallitus · Everyman’s rights</a></li><li><a href="https://www.eraluvat.fi/en/off-road-traffic" target="_blank" rel="noopener">Eräluvat · Off-road traffic</a></li><li><a href="https://matkailu.samediggi.fi/en/sanasto/husky-dogs/" target="_blank" rel="noopener">Sámi Parliament · Husky dogs（旅游词汇）</a></li><li><a href="https://www.luontoon.fi/en/articles/korouoma-frozen-waterfalls" target="_blank" rel="noopener">Metsähallitus · Korouoma frozen waterfalls</a></li><li><a href="https://stat.fi/en/publication/cm1iv7skca3qa07w7pm1c08o5" target="_blank" rel="noopener">Statistics Finland · Free-time residences</a></li><li><a href="https://projects.pilkington.com/show/7544/Igloos-in-Kakslauttanen-Arctic-Resort-Finland.aspx" target="_blank" rel="noopener">Pilkington · Igloos in Kakslauttanen</a></li></ul></div></div></article><article class="cx-mod" id="cx-helsinki"><figure class="cx-cover"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Helsingin_tuomiokirkko_ja_kauppatori_Ruotsinlaivalta_n%C3%A4htyn%C3%A4.jpg/960px-Helsingin_tuomiokirkko_ja_kauppatori_Ruotsinlaivalta_n%C3%A4htyn%C3%A4.jpg" alt="从海上看赫尔辛基大教堂与集市广场" loading="lazy" decoding="async" width="960" height="640" referrerpolicy="no-referrer"><figcaption>赫尔辛基大教堂与集市广场 · 图：Zache · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_ja_kauppatori_Ruotsinlaivalta_n%C3%A4htyn%C3%A4.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure><div class="cx-body"><div class="cx-head"><div class="cx-num">08</div><h3>赫尔辛基与芬兰历史<span class="cx-en">Helsinki, History & Nordic Design</span></h3></div><p class="cx-lede">赫尔辛基是一座年轻的首都：它在 19 世纪初才成为首都，新古典主义的城市中心与 20 世纪的现代设计在这里并存。</p><div class="cx-h4">核心知识</div><ul class="cx-ul"><li><span class="cx-k cx-k-his">历史</span>从中世纪起，芬兰长期是瑞典王国的一部分；1809 年起成为俄罗斯帝国下的自治大公国。</li><li><span class="cx-k cx-k-his">历史</span>1812 年赫尔辛基成为首都；1917 年 12 月 6 日芬兰议会通过独立宣言，这一天是芬兰独立日。</li><li><span class="cx-k cx-k-his">历史</span>参议院广场与赫尔辛基大教堂由建筑师 Carl Ludvig Engel 以新古典主义风格设计，大教堂在他去世后于 1852 年落成。</li><li><span class="cx-k cx-k-cus">文化习俗</span>Alvar Aalto（1898–1976）代表了芬兰现代建筑与设计：芬兰大厦（Finlandia Hall，1971）、Aalto 花瓶（1936 年设计竞赛作品，由 Iittala 生产）。</li><li><span class="cx-k cx-k-cus">文化习俗</span>设计品牌：Iittala 玻璃厂创立于 1881 年，Marimekko 创立于 1951 年。</li></ul><div class="cx-h4">简明时间轴</div><ol class="cx-tl"><li><b>约 1323</b><span>西部与南部芬兰通过和约划入瑞典王国（瑞典统治时期，至 1809）</span></li><li><b>1809</b><span>波尔沃议会，芬兰成为俄罗斯帝国下的自治大公国</span></li><li><b>1812</b><span>赫尔辛基成为首都（取代图尔库）</span></li><li><b>1852</b><span>赫尔辛基大教堂（原圣尼古拉教堂）落成</span></li><li><b>1917</b><span>12 月 6 日，芬兰宣布独立</span></li><li><b>1951</b><span>Marimekko 创立</span></li><li><b>1971</b><span>Alvar Aalto 设计的芬兰大厦落成</span></li><li><b>2018</b><span>Oodi 中央图书馆开馆</span></li></ol><div class="cx-fun"><b>✦ 趣味知识</b>Oodi 中央图书馆在 2018 年 12 月 5 日，也就是芬兰独立日前夕开馆，被视为献给全民的“客厅”：除了借书，还能用缝纫机、3D 打印机和录音室。</div><details class="cx-more"><summary><span class="o">展开阅读</span><span class="c">收起</span></summary><h5>咖啡与城市生活</h5><p>芬兰人均年咖啡消费约 12 公斤，常年位居世界前列。很多工作场所的集体协议会保障员工的咖啡休息时间（kahvitauko），但这不是法律规定。</p><figure class="cx-fig cx-fig-sm"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Helsinki_Central_Library_Oodi_from_north.jpg/960px-Helsinki_Central_Library_Oodi_from_north.jpg" alt="赫尔辛基 Oodi 中央图书馆外观" loading="lazy" decoding="async" width="960" height="480" referrerpolicy="no-referrer"><figcaption>Oodi 中央图书馆 · 图：TuukkaH · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Helsinki_Central_Library_Oodi_from_north.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure></details><div class="cx-trips"><span>关联行程</span><a class="cx-trip" href="#v1-day8"><b>Day 8 · 1/10</b>1/10 赫尔辛基自由活动</a></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://finland.fi/life-society/main-outlines-of-finnish-history/" target="_blank" rel="noopener">ThisisFINLAND · Main outlines of Finnish history</a></li><li><a href="https://historia.hel.fi/en/kaannekohdat/1800-luku/1812-capital-city" target="_blank" rel="noopener">Helsinki City Museum · 1812 capital city</a></li><li><a href="https://finland.fi/life-society/helsinkis-senate-square/" target="_blank" rel="noopener">ThisisFINLAND · Helsinki’s Senate Square</a></li><li><a href="https://www.alvaraalto.fi/en/alvar-aalto/" target="_blank" rel="noopener">Alvar Aalto Foundation · Alvar Aalto</a></li><li><a href="https://company.marimekko.com/about-marimekko/" target="_blank" rel="noopener">Marimekko · About</a></li><li><a href="https://oodihelsinki.fi/en/" target="_blank" rel="noopener">Oodi Helsinki Central Library</a></li><li><a href="https://www.visitfinland.com/en/articles/finnish-coffee-culture-explained/" target="_blank" rel="noopener">Visit Finland · Finnish coffee culture</a></li><li><a href="https://finland.fi/arts-culture/exploring-the-finnish-affinity-for-coffee/" target="_blank" rel="noopener">ThisisFINLAND · Finnish affinity for coffee</a></li></ul></div></div></article><div class="cx-sec-h" id="cx-foodguide"><h3>芬兰美食图鉴</h3><span>Finnish Food Guide</span></div><p class="cx-sec-p">标签依据：「餐厅常见」指拉普兰 / 芬兰餐厅菜单上常见的菜式；「超市可购买」依据 Visit Finland 等资料说明的超市供应情况；「值得尝试」为旅行推荐。实际供应以当地为准。</p><div class="cx-food"><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Poronk%C3%A4ristys.jpg/960px-Poronk%C3%A4ristys.jpg" alt="芬兰传统炖炒驯鹿肉（Poronkäristys）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Poronkäristys</span><span class="fe">Sautéed Reindeer</span><span class="fz">芬兰传统炖炒驯鹿肉</span><p>驯鹿肉切成薄片，用黄油和洋葱慢慢炒炖，传统配土豆泥和越橘。</p><div class="ft"><span class="">值得尝试</span><span class="r">餐厅常见</span></div></div><div class="fc">图：Htm · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Poronk%C3%A4ristys.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Salmon_soup_-_Lohikeitto_-_Laxsoppa_IMG_5602_C.JPG/960px-Salmon_soup_-_Lohikeitto_-_Laxsoppa_IMG_5602_C.JPG" alt="奶油三文鱼汤（Lohikeitto）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Lohikeitto</span><span class="fe">Salmon Soup</span><span class="fz">奶油三文鱼汤</span><p>三文鱼、土豆、胡萝卜、韭葱加少许奶油和莳萝，暖身的家常汤。</p><div class="ft"><span class="r">餐厅常见</span><span class="">值得尝试</span></div></div><div class="fc">图：Anneli Salo · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Salmon_soup_-_Lohikeitto_-_Laxsoppa_IMG_5602_C.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Salvelinus_alpinus_alpinus.JPG/960px-Salvelinus_alpinus_alpinus.JPG" alt="北极红点鲑（Nieriä）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Nieriä</span><span class="fe">Arctic Char</span><span class="fz">北极红点鲑</span><p>生活在北方寒冷湖泊与河流中的鲑科鱼，肉质细嫩，是北欧料理常用的冷水鱼。（图为罗瓦涅米 Arktikum 博物馆标本）</p><div class="ft"><span class="">值得尝试</span></div></div><div class="fc">图：Zouavman Le Zouave · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvelinus_alpinus_alpinus.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg/960px-Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg" alt="芬兰面包奶酪（Leipäjuusto）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Leipäjuusto</span><span class="fe">Finnish Bread Cheese</span><span class="fz">芬兰面包奶酪</span><p>烘烤出焦斑的奶酪，常温热后配云莓酱；萨米传统中会放进咖啡里。大部分超市有售。</p><div class="ft"><span class="s">超市可购买</span><span class="">值得尝试</span></div></div><div class="fc">图：Teemu Rajala · CC BY 2.5 · <a href="https://commons.wikimedia.org/wiki/File:Leip%C3%A4juusto_cheese_with_cloudberry_jam.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Box_of_cloudberry.jpg/960px-Box_of_cloudberry.jpg" alt="云莓（Lakka / Hilla）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Lakka / Hilla</span><span class="fe">Cloudberry</span><span class="fz">云莓</span><p>生长在北方沼泽地的金黄色浆果，味道酸甜独特；云莓果酱是常见的伴手礼。</p><div class="ft"><span class="">值得尝试</span><span class="s">超市可购买</span></div></div><div class="fc">图：Vsatinet · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Box_of_cloudberry.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cowberry.jpg/960px-Cowberry.jpg" alt="越橘（Puolukka）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Puolukka</span><span class="fe">Lingonberry</span><span class="fz">越橘</span><p>森林里常见的红色小浆果，味道偏酸，常做成酱，搭配驯鹿肉等肉类。</p><div class="ft"><span class="r">餐厅常见</span></div></div><div class="fc">图：Jonas Bergsten · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Cowberry.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Karjalanpiirakka_with_egg_butter.jpg/960px-Karjalanpiirakka_with_egg_butter.jpg" alt="卡累利阿馅饼（Karjalanpiirakka）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Karjalanpiirakka</span><span class="fe">Karelian Pie</span><span class="fz">卡累利阿馅饼</span><p>薄薄的黑麦饼皮包着米粥馅，常配鸡蛋黄油；2003 年起为欧盟“传统特色保证”（TSG）产品。</p><div class="ft"><span class="s">超市可购买</span><span class="">值得尝试</span></div></div><div class="fc">图：Olivia Fries · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Karjalanpiirakka_with_egg_butter.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG/960px-Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG" alt="黑麦面包（Ruisleipä）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Ruisleipä</span><span class="fe">Rye Bread</span><span class="fz">黑麦面包</span><p>偏酸、扎实的黑麦面包，在为芬兰独立 100 周年（2017）举办的公众投票中被选为芬兰国民美食。</p><div class="ft"><span class="s">超市可购买</span></div></div><div class="fc">图：Hellahulla (Hellahulla) · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Korvapuusteja_IMG_2124_C.JPG/960px-Korvapuusteja_IMG_2124_C.JPG" alt="芬兰肉桂卷（Korvapuusti）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Korvapuusti</span><span class="fe">Cinnamon Bun</span><span class="fz">芬兰肉桂卷</span><p>软面包卷上黄油、糖和肉桂，表面撒珍珠糖；名字字面意思是“耳光”，这是常见的民间解释。</p><div class="ft"><span class="">值得尝试</span></div></div><div class="fc">图：Anneli Salo · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Korvapuusteja_IMG_2124_C.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></div><div class="cx-fcard"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Gl%C3%B6gg_kastrull.JPG/960px-Gl%C3%B6gg_kastrull.JPG" alt="北欧冬季香料热饮（Glögi）" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="fb"><span class="fi">Glögi</span><span class="fe">Spiced Winter Drink</span><span class="fz">北欧冬季香料热饮</span><p>冬季热饮，用果汁（无酒精）或葡萄酒加香料煮成，常放杏仁片和葡萄干。（图为瑞典 glögg 熬煮中）</p><div class="ft"><span class="">值得尝试</span></div></div><div class="fc">图：Mr.choppers · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Gl%C3%B6gg_kastrull.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></div></div></div><div class="cx-src"><b>参考来源</b><ul><li><a href="https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/" target="_blank" rel="noopener">Visit Finland · Traditional and iconic foods</a></li><li><a href="https://www.visitfinland.com/en/articles/best-finnish-desserts/" target="_blank" rel="noopener">Visit Finland · Best Finnish desserts</a></li><li><a href="https://finland.fi/life-society/rye-bread-reigns-as-the-finnish-food/" target="_blank" rel="noopener">ThisisFINLAND · Rye bread reigns</a></li><li><a href="https://finland.fi/christmas/oh-so-sweet-christmas/" target="_blank" rel="noopener">ThisisFINLAND · Oh so sweet Christmas（Glögi）</a></li><li><a href="https://www.ruokavirasto.fi/en/foodstuffs/food-sector/ainesosat-ja-sisalto/scheme-for-registration-of-names/" target="_blank" rel="noopener">Ruokavirasto · Protected names（TSG）</a></li></ul></div><div class="cx-sec-h" id="cx-words"><h3>旅行前了解的芬兰关键词</h3><span>Finnish Keywords</span></div><p class="cx-sec-p">点击卡片查看解释。</p><div class="cx-words"><details class="cx-word"><summary><span class="w">Lappi</span><span class="m">拉普兰</span></summary><p>芬兰最北的行政区（Lapland），罗瓦涅米是首府。</p></details><details class="cx-word"><summary><span class="w">Sápmi</span><span class="m">萨米传统文化区域</span></summary><p>横跨挪威、瑞典、芬兰、俄罗斯北部的萨米人传统居住地域，不是国家。</p></details><details class="cx-word"><summary><span class="w">Sámi</span><span class="m">萨米人</span></summary><p>欧盟范围内唯一被正式承认的原住民族；芬兰约 1 万人。</p></details><details class="cx-word"><summary><span class="w">Revontulet</span><span class="m">北极光</span></summary><p>字面意思“狐狸之火”（revon = 狐狸的，tulet = 火），来自狐狸尾巴扫出火花的民间传说。</p></details><details class="cx-word"><summary><span class="w">Kaamos</span><span class="m">极夜</span></summary><p>太阳不升出地平线的时期，只出现在北极圈以北。</p></details><details class="cx-word"><summary><span class="w">Sisu</span><span class="m">坚韧与毅力</span></summary><p>面对逆境时的决心、勇气和坚持，被视为芬兰民族性格的关键词。</p></details><details class="cx-word"><summary><span class="w">Sauna</span><span class="m">桑拿</span></summary><p>少数进入其他语言的芬兰语词之一；芬兰桑拿文化 2020 年列入 UNESCO 非遗名录。</p></details><details class="cx-word"><summary><span class="w">Löyly</span><span class="m">桑拿蒸汽及热感</span></summary><p>把水泼到热石上升起的蒸汽，被称为桑拿的“灵魂”。</p></details><details class="cx-word"><summary><span class="w">Mökki</span><span class="m">乡间度假木屋</span></summary><p>芬兰约有 50 万座，多在湖边或森林里，常自带桑拿。</p></details><details class="cx-word"><summary><span class="w">Joulupukki</span><span class="m">圣诞老人</span></summary><p>字面意思“圣诞山羊”（joulu = 圣诞）。</p></details><details class="cx-word"><summary><span class="w">Napapiiri</span><span class="m">北极圈</span></summary><p>napa = 极，piiri = 圈；罗瓦涅米的圣诞老人村就位于北极圈旁。</p></details><details class="cx-word"><summary><span class="w">Kiitos</span><span class="m">谢谢</span></summary><p>最常用的礼貌用语，读音近似 “KEE-tos”。</p></details><details class="cx-word"><summary><span class="w">Moi</span><span class="m">你好</span></summary><p>日常口语问候，也常重复说成 “Moi moi”，用于告别。</p></details><details class="cx-word"><summary><span class="w">Kippis</span><span class="m">干杯</span></summary><p>举杯时说。</p></details></div><p class="cx-credits">图片均来自 Wikimedia Commons，按各自许可（CC0 / 公有领域 / CC BY / CC BY-SA）使用，作者与许可已在每张图下注明；网页仅做显示裁切，未修改原图。日照数据按 NOAA 太阳位置算法估算。</p></div>
+</section>
+
 <!-- ===== REFERENCES ===== -->
 <section class="booking-section">
   <span class="section-label">参考资料</span>
@@ -3103,6 +3310,54 @@ render();
           <td class="prov">Pure Burger Rovaniemi · 简餐备选</td>
           <td><span class="tag tag-optional">未预约</span></td>
           <td class="note">Google Maps 搜索餐厅名称 · 无需预约</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="book-phase">
+    <div class="book-phase-head">
+      <span class="book-phase-icon">&#128218;</span>
+      <span class="book-phase-title">文化与历史 · Culture &amp; History</span>
+    </div>
+    <table class="book-table">
+      <thead><tr><th>主题</th><th>来源（完整列表见文化板块各模块底部）</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="prov">萨米人：北极圈原住民<br>Sámi Culture</td>
+          <td class="note"><a href="https://samediggi.fi/en/about-us/" target="_blank">Sámi Parliament in Finland · About us</a> · <a href="https://samediggi.fi/en/areas-of-expertise/livelihoods-justice-and-environment/responsible-sami-tourism/" target="_blank">Sámi Parliament · Responsible Sámi tourism</a> · <a href="https://matkailu.samediggi.fi/en/sanasto/reindeer-owner/" target="_blank">Sámi Parliament · Reindeer owner（旅游词汇）</a> · <a href="https://finland.fi/life-society/integral-to-the-culture-sami-languages-stay-vibrant-in-finland/" target="_blank">ThisisFINLAND · Sámi languages</a></td>
+        </tr>
+        <tr>
+          <td class="prov">极光的科学与传说<br>Northern Lights & Mythology</td>
+          <td class="note"><a href="https://en.ilmatieteenlaitos.fi/northern-lights" target="_blank">FMI · Northern lights</a> · <a href="https://en.ilmatieteenlaitos.fi/auroras-in-finland" target="_blank">FMI · Auroras in Finland</a> · <a href="https://en.ilmatieteenlaitos.fi/auroras-and-space-weather" target="_blank">FMI · Auroras and space weather</a> · <a href="https://science.nasa.gov/sun/auroras/" target="_blank">NASA · Auroras</a></td>
+        </tr>
+        <tr>
+          <td class="prov">芬兰桑拿文化<br>Finnish Sauna Culture</td>
+          <td class="note"><a href="https://ich.unesco.org/en/RL/sauna-culture-in-finland-01596" target="_blank">UNESCO · Sauna culture in Finland</a> · <a href="https://finland.fi/life-society/bare-facts-of-the-sauna/" target="_blank">ThisisFINLAND · Bare facts of the sauna</a> · <a href="https://www.visitfinland.com/en/articles/10-sauna-tips-for-beginners/" target="_blank">Visit Finland · 10 sauna tips for beginners</a> · <a href="https://finland.fi/emoji/sauna-whisk/" target="_blank">ThisisFINLAND · Sauna whisk</a></td>
+        </tr>
+        <tr>
+          <td class="prov">拉普兰饮食文化<br>Taste of Lapland</td>
+          <td class="note"><a href="https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/" target="_blank">Visit Finland · Traditional and iconic foods</a> · <a href="https://paliskunnat.fi/reindeer/reindeer-food/pdo-status/" target="_blank">Reindeer Herders’ Association · PDO status</a> · <a href="https://www.ruokavirasto.fi/en/foodstuffs/food-sector/ainesosat-ja-sisalto/scheme-for-registration-of-names/" target="_blank">Ruokavirasto · Protected names scheme</a></td>
+        </tr>
+        <tr>
+          <td class="prov">圣诞老人和北极圈<br>Santa Claus & Arctic Circle</td>
+          <td class="note"><a href="https://finland.fi/christmas/laying-claim-to-claus/" target="_blank">ThisisFINLAND · Laying claim to Claus</a> · <a href="https://finland.fi/christmas/yes-santa-claus-is-from-finland-ten-top-facts-about-father-christmas/" target="_blank">ThisisFINLAND · Santa Claus is from Finland</a> · <a href="https://santaclausvillage.info/info-and-tips/roosevelt-cottage/" target="_blank">Santa Claus Village · Roosevelt Cottage</a> · <a href="https://www.visitrovaniemi.fi/love/arctic-circle/" target="_blank">Visit Rovaniemi · Arctic Circle</a></td>
+        </tr>
+        <tr>
+          <td class="prov">破冰船与芬兰极地工业<br>Icebreakers & Arctic Engineering</td>
+          <td class="note"><a href="https://www.icebreaking.com/history-of-sampo-icebreaker/" target="_blank">Icebreaker Sampo · History</a> · <a href="https://www.icebreaking.com/icebreaker-sampo-cruise/" target="_blank">Icebreaker Sampo · Cruise</a> · <a href="https://www.portofhelsinki.fi/en/kaija/columns/finland-is-a-unique-country-icebreaking-must-function/" target="_blank">Port of Helsinki · Finland is a unique country</a> · <a href="https://www.wartsila.com/encyclopedia/term/icebreaker" target="_blank">Wärtsilä · Icebreaker</a></td>
+        </tr>
+        <tr>
+          <td class="prov">极夜与芬兰人的冬季生活<br>Polar Night & Nordic Lifestyle</td>
+          <td class="note"><a href="https://finland.fi/life-society/when-the-sun-doesnt-rise-in-northern-finland/" target="_blank">ThisisFINLAND · When the sun doesn’t rise</a> · <a href="https://finland.fi/arts-culture/sisu-within-finnish-key-life-love-success/" target="_blank">ThisisFINLAND · Sisu</a> · <a href="https://www.luontoon.fi/en/articles/everymans-rights" target="_blank">Metsähallitus · Everyman’s rights</a> · <a href="https://www.eraluvat.fi/en/off-road-traffic" target="_blank">Eräluvat · Off-road traffic</a></td>
+        </tr>
+        <tr>
+          <td class="prov">赫尔辛基与芬兰历史<br>Helsinki, History & Nordic Design</td>
+          <td class="note"><a href="https://finland.fi/life-society/main-outlines-of-finnish-history/" target="_blank">ThisisFINLAND · Main outlines of Finnish history</a> · <a href="https://historia.hel.fi/en/kaannekohdat/1800-luku/1812-capital-city" target="_blank">Helsinki City Museum · 1812 capital city</a> · <a href="https://finland.fi/life-society/helsinkis-senate-square/" target="_blank">ThisisFINLAND · Helsinki’s Senate Square</a> · <a href="https://www.alvaraalto.fi/en/alvar-aalto/" target="_blank">Alvar Aalto Foundation · Alvar Aalto</a></td>
+        </tr>
+        <tr>
+          <td class="prov">芬兰美食图鉴<br>Food Guide</td>
+          <td class="note"><a href="https://www.visitfinland.com/en/articles/finlands-traditional-and-iconic-foods/" target="_blank">Visit Finland · Traditional and iconic foods</a> · <a href="https://www.visitfinland.com/en/articles/best-finnish-desserts/" target="_blank">Visit Finland · Best Finnish desserts</a> · <a href="https://finland.fi/life-society/rye-bread-reigns-as-the-finnish-food/" target="_blank">ThisisFINLAND · Rye bread reigns</a> · <a href="https://finland.fi/christmas/oh-so-sweet-christmas/" target="_blank">ThisisFINLAND · Oh so sweet Christmas（Glögi）</a> · <a href="https://www.ruokavirasto.fi/en/foodstuffs/food-sector/ainesosat-ja-sisalto/scheme-for-registration-of-names/" target="_blank">Ruokavirasto · Protected names（TSG）</a></td>
         </tr>
       </tbody>
     </table>
